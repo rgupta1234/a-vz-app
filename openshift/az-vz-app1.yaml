@@ -58,7 +58,7 @@ metadata:
   annotations:
     image.openshift.io/triggers: '[{"from":{"kind":"ImageStreamTag","name":"a-vz-app:latest"},"fieldPath":"spec.template.spec.containers[?(@.name==\"app\")].image"}]'
 spec:
-  replicas: 2
+  replicas: 4
   selector:
     matchLabels:
       app: a-vz-app
